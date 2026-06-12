@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Practice</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .container {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .active {
+            color: white;
+            background: green;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .gallery img {
+            width: 150px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin: 5px;
+        }
+
+        .gallery img.big {
+            transform: scale(1.5);
+        }
+
+        ul {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 id="title">DOM Практика</h1>
+
+<div class="container">
+    <div>Перший div</div>
+    <div class="item">Другий div</div>
+    <div class="item" data-test="test123">Третій div</div>
+</div>
+
+<p class="text">Текст 1</p>
+<p class="text">Текст 2</p>
+
+<button id="themeBtn">Змінити тему</button>
+
+<hr>
+
+<h2>Зміна тексту</h2>
+<p id="changeText">Старий текст</p>
+<button id="changeBtn">Змінити текст</button>
+
+<hr>
+
+<h2>Створення списку</h2>
+<div id="listContainer"></div>
+
+<hr>
+
+<h2>Створення елемента</h2>
+<button id="createBtn">Створити елемент</button>
+
+<hr>
+
+<h2>Видалення елемента</h2>
+<p id="deleteMe">Видали мене</p>
+<button id="deleteBtn">Видалити</button>
+
+<hr>
+
+<h2>Заміна елемента</h2>
+<h3 id="oldTitle">Старий заголовок</h3>
+<button id="replaceBtn">Замінити</button>
+
+<hr>
+
+<h2>Атрибути</h2>
+<img id="img"
+     src="https://picsum.photos/200"
+     alt="photo">
+
+<button id="attrBtn">Змінити атрибут</button>
+
+<hr>
+
+<h2>Події</h2>
+<button id="eventBtn">Натисни мене</button>
+
+<hr>
+
+<h2>Галерея</h2>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/10/200/150">
+    <img src="https://picsum.photos/id/20/200/150">
+    <img src="https://picsum.photos/id/30/200/150">
+</div>
+
+<hr>
+
+<h2>Фільтр списку</h2>
+
+<input type="text" id="filterInput" placeholder="Пошук...">
+
+<ul id="filterList">
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Orange</li>
+    <li>Mango</li>
+    <li>Pineapple</li>
+</ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
